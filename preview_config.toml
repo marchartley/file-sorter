@@ -1,0 +1,63 @@
+default_preview = "auto"
+office_conversion = true
+
+[[groups]]
+name = "Images"
+preview = "image"
+extensions = [
+    "jpg", "jpeg", "png", "gif", "bmp", "tif", "tiff", "webp", "ico",
+    "ppm", "pgm", "pbm", "heic", "avif",
+]
+
+[[groups]]
+name = "Archives"
+preview = "archive"
+extensions = ["zip", "rar", "7z", "tar", "gz", "bz2", "xz", "tgz", "tbz", "tbz2", "txz"]
+
+[[groups]]
+name = "PDFs"
+preview = "pdf"
+extensions = ["pdf"]
+
+[[groups]]
+name = "Office documents"
+preview = "office"
+extensions = ["odg", "odp", "pptx", "doc", "docx", "ods", "odt", "xls", "xlsx"]
+
+[[groups]]
+name = "Markup"
+preview = "text"
+extensions = ["html", "htm", "xml", "md", "markdown", "toml", "json", "yaml", "yml"]
+
+[[groups]]
+name = "Text and source files"
+preview = "text"
+extensions = [
+    "txt", "log", "csv", "tsv", "py", "c", "cpp", "h", "js", "css",
+    "ini", "cfg", "rtf", "sql", "sh", "bat",
+]
+
+[[groups]]
+name = "Databases"
+preview = "sqlite"
+extensions = ["sqlite", "sqlite3", "db", "db3"]
+
+[[groups]]
+name = "Fonts"
+preview = "font"
+extensions = ["ttf", "otf"]
+
+[[groups]]
+name = "3D models"
+preview = "3d"
+extensions = ["stl", "fbx"]
+
+[preview_overrides]
+
+[limits]
+text_bytes = 524_288
+archive_entries = 10_000
+xml_nodes = 10_000
+# Zero leaves the app's image pixel limit unset.
+sorter_image_pixels = 0
+duplicate_image_pixels = 25_000_000
